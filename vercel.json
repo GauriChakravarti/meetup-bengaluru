@@ -1,0 +1,11 @@
+{
+  "functions": {
+    "api/plan.js": {
+      "maxDuration": 15
+    }
+  },
+  "env": {
+    "RATE_LIMIT_MAX": "10",
+    "CACHE_TTL_HOURS": "24"
+  }
+}
